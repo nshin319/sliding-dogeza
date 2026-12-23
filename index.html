@@ -132,6 +132,14 @@ h1 span{display:block;font-size:1.45em}
     <div class="act"><button id="rb">もどる</button></div></div>
 </div></div>
 
+<style>
+#re{position:fixed;top:8px;right:68px;min-height:44px;padding:0 12px;font-size:15px;background:var(--paper);box-shadow:0 3px 0 var(--ink)}
+body:has(#title:not([hidden]),#final:not([hidden]),#rank:not([hidden])) #re{display:none}
+@media(min-width:601px){.top{padding-right:148px}}
+@media(max-width:600px){#re{top:60px;right:12px}}
+</style>
+<button id="re">やり直す</button>
+
 <script src="config.js"></script>
 <script src="game.js"></script>
 </body>
