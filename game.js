@@ -262,4 +262,7 @@ const draw=()=>{const s=ST[st];S=Math.min(W/4.2,H/4.9)*zoom;G=ph==='title'?H*.62
 let pt=performance.now();
 const loop=n=>{const dt=Math.min(.033,(n-pt)/1000);pt=n;step(dt);draw();requestAnimationFrame(loop)};
 requestAnimationFrame(loop);
+/* 途中で最初から。フォーカスが残るとスペースキーで誤爆するので外す */
+$('re').onclick=()=>{$('re').blur();$('again').click()};
+$('snd').addEventListener('click',()=>$('snd').blur());
 }
